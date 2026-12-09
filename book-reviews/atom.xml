@@ -7,9 +7,23 @@
 <atom:link href="https://longboredsurfer.com/book-reviews/atom.xml" rel="self" type="application/rss+xml" />
 <description>The RSS feed for LongboredSurfer.com's book reviews.</description>
 <language>en-us</language>
-<pubDate>Fri, 20 Nov 2026 00:00:00 -0700</pubDate>
+<pubDate>Sat, 05 Dec 2026 00:00:00 -0700</pubDate>
 <docs>https://longboredsurfer.com/book-reviews/atom.xml</docs>
 <generator>https://longboredsurfer.com</generator>
+<item>
+<title>Harry Potter and the Half-Blood Prince (Full-Cast Edition)</title>
+<link>https://longboredsurfer.com/book-reviews/harry-potter-and-the-half-blood-prince-full-cast-edition</link>
+<description>I've been listening to these full-cast versions with my youngest, though we seemed to have more of...</description>
+<pubDate>Sat, 05 Dec 2026 00:00:00 -0700</pubDate>
+<guid>https://longboredsurfer.com/book-reviews/harry-potter-and-the-half-blood-prince-full-cast-edition</guid>
+</item>
+<item>
+<title>Memory&#39;s Legion</title>
+<link>https://longboredsurfer.com/book-reviews/memorys-legion</link>
+<description>This is a collection of short stories released between each of the books (but compiled into one, in...</description>
+<pubDate>Thu, 03 Dec 2026 00:00:00 -0700</pubDate>
+<guid>https://longboredsurfer.com/book-reviews/memorys-legion</guid>
+</item>
 <item>
 <title>The Fires of December</title>
 <link>https://longboredsurfer.com/book-reviews/the-fires-of-december</link>
@@ -65,20 +79,6 @@
 <description>A perfect setup for the next book - the series finale. I've appreciate the way the stories keep me...</description>
 <pubDate>Tue, 22 Sep 2026 00:00:00 -0600</pubDate>
 <guid>https://longboredsurfer.com/book-reviews/tiamats-wrath</guid>
-</item>
-<item>
-<title>Lux</title>
-<link>https://longboredsurfer.com/book-reviews/lux</link>
-<description>This is a great side-series to the main series of "The Reckoners" by Brandon Sanderson. I really...</description>
-<pubDate>Fri, 11 Sep 2026 00:00:00 -0600</pubDate>
-<guid>https://longboredsurfer.com/book-reviews/lux</guid>
-</item>
-<item>
-<title>Do Nothing</title>
-<link>https://longboredsurfer.com/book-reviews/do-nothing</link>
-<description>I read this with a book club at work, on the heels of reading a book about acknowledging the time...</description>
-<pubDate>Sat, 05 Sep 2026 00:00:00 -0600</pubDate>
-<guid>https://longboredsurfer.com/book-reviews/do-nothing</guid>
 </item>
 </channel>
 </rss>

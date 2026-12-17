@@ -1335,6 +1335,7 @@ https://longboredsurfer.com/charts/2022
 https://longboredsurfer.com/charts/2023
 https://longboredsurfer.com/charts/2024
 https://longboredsurfer.com/charts/2025
+https://longboredsurfer.com/charts/2026
 https://longboredsurfer.com/charts/artists
 https://longboredsurfer.com/charts/artists/10cc
 https://longboredsurfer.com/charts/artists/112
@@ -1378,6 +1379,7 @@ https://longboredsurfer.com/charts/artists/alan-parsons-project
 https://longboredsurfer.com/charts/artists/alanis-morissette
 https://longboredsurfer.com/charts/artists/alessia-cara
 https://longboredsurfer.com/charts/artists/alex-band
+https://longboredsurfer.com/charts/artists/alex-warren
 https://longboredsurfer.com/charts/artists/alice-cooper
 https://longboredsurfer.com/charts/artists/alicia-bridges
 https://longboredsurfer.com/charts/artists/alicia-keys
@@ -1453,6 +1455,7 @@ https://longboredsurfer.com/charts/artists/bette-midler
 https://longboredsurfer.com/charts/artists/betty-everett
 https://longboredsurfer.com/charts/artists/beyonce
 https://longboredsurfer.com/charts/artists/big-sean
+https://longboredsurfer.com/charts/artists/bigxthaplug
 https://longboredsurfer.com/charts/artists/bill-haley-his-comets
 https://longboredsurfer.com/charts/artists/bill-withers
 https://longboredsurfer.com/charts/artists/billie-eilish
@@ -1525,6 +1528,7 @@ https://longboredsurfer.com/charts/artists/bts
 https://longboredsurfer.com/charts/artists/buckinghams
 https://longboredsurfer.com/charts/artists/buddy-clark
 https://longboredsurfer.com/charts/artists/burl-ives
+https://longboredsurfer.com/charts/artists/burna-boy
 https://longboredsurfer.com/charts/artists/busta-rhymes
 https://longboredsurfer.com/charts/artists/calvin-harris
 https://longboredsurfer.com/charts/artists/cameo
@@ -1678,10 +1682,12 @@ https://longboredsurfer.com/charts/artists/dixie-chicks
 https://longboredsurfer.com/charts/artists/dj-jazzy-jeff-the-fresh-prince
 https://longboredsurfer.com/charts/artists/dj-khaled
 https://longboredsurfer.com/charts/artists/dj-snake
+https://longboredsurfer.com/charts/artists/djo
 https://longboredsurfer.com/charts/artists/dobie-gray
 https://longboredsurfer.com/charts/artists/doechii
 https://longboredsurfer.com/charts/artists/doja-cat
 https://longboredsurfer.com/charts/artists/dolly-parton
+https://longboredsurfer.com/charts/artists/dominic-fike
 https://longboredsurfer.com/charts/artists/don-cornell
 https://longboredsurfer.com/charts/artists/don-gibson
 https://longboredsurfer.com/charts/artists/don-henley
@@ -1726,6 +1732,7 @@ https://longboredsurfer.com/charts/artists/edgar-winter-group
 https://longboredsurfer.com/charts/artists/edwin-starr
 https://longboredsurfer.com/charts/artists/electric-light-orchestra
 https://longboredsurfer.com/charts/artists/eli-young-band
+https://longboredsurfer.com/charts/artists/ella-langley
 https://longboredsurfer.com/charts/artists/ella-mai
 https://longboredsurfer.com/charts/artists/elle-king
 https://longboredsurfer.com/charts/artists/ellie-goulding
@@ -1844,6 +1851,7 @@ https://longboredsurfer.com/charts/artists/gordon-jenkins-the-weavers
 https://longboredsurfer.com/charts/artists/gordon-lightfoot
 https://longboredsurfer.com/charts/artists/gorillaz
 https://longboredsurfer.com/charts/artists/gq
+https://longboredsurfer.com/charts/artists/gracie-abrams
 https://longboredsurfer.com/charts/artists/grand-funk-railroad
 https://longboredsurfer.com/charts/artists/grass-roots
 https://longboredsurfer.com/charts/artists/green-day
@@ -2037,6 +2045,7 @@ https://longboredsurfer.com/charts/artists/kay-starr
 https://longboredsurfer.com/charts/artists/kc
 https://longboredsurfer.com/charts/artists/kc-the-sunshine-band
 https://longboredsurfer.com/charts/artists/keha
+https://longboredsurfer.com/charts/artists/kehlani
 https://longboredsurfer.com/charts/artists/keith-sweat
 https://longboredsurfer.com/charts/artists/keith-urban
 https://longboredsurfer.com/charts/artists/kelis
@@ -2089,6 +2098,7 @@ https://longboredsurfer.com/charts/artists/lee-brice
 https://longboredsurfer.com/charts/artists/lee-dorsey
 https://longboredsurfer.com/charts/artists/lenny-kravitz
 https://longboredsurfer.com/charts/artists/leo-sayer
+https://longboredsurfer.com/charts/artists/leon-thomas
 https://longboredsurfer.com/charts/artists/leona-lewis
 https://longboredsurfer.com/charts/artists/les-baxter
 https://longboredsurfer.com/charts/artists/les-brown
@@ -2146,6 +2156,7 @@ https://longboredsurfer.com/charts/artists/luke-combs
 https://longboredsurfer.com/charts/artists/lupe-fiasco
 https://longboredsurfer.com/charts/artists/luther-vandross
 https://longboredsurfer.com/charts/artists/mac-davis
+https://longboredsurfer.com/charts/artists/mac-miller
 https://longboredsurfer.com/charts/artists/machine-gun-kelly
 https://longboredsurfer.com/charts/artists/macklemore-ryan-lewis
 https://longboredsurfer.com/charts/artists/madonna
@@ -2271,6 +2282,7 @@ https://longboredsurfer.com/charts/artists/ohio-players
 https://longboredsurfer.com/charts/artists/ojays
 https://longboredsurfer.com/charts/artists/old-dominion
 https://longboredsurfer.com/charts/artists/oliver
+https://longboredsurfer.com/charts/artists/olivia-dean
 https://longboredsurfer.com/charts/artists/olivia-newton-john
 https://longboredsurfer.com/charts/artists/olivia-rodrigo
 https://longboredsurfer.com/charts/artists/omarion
@@ -2331,6 +2343,7 @@ https://longboredsurfer.com/charts/artists/phil-harris
 https://longboredsurfer.com/charts/artists/phillip-phillips
 https://longboredsurfer.com/charts/artists/pink
 https://longboredsurfer.com/charts/artists/pink-floyd
+https://longboredsurfer.com/charts/artists/pinkpantheress
 https://longboredsurfer.com/charts/artists/pitbull
 https://longboredsurfer.com/charts/artists/platters
 https://longboredsurfer.com/charts/artists/playboi-carti
@@ -2374,6 +2387,7 @@ https://longboredsurfer.com/charts/artists/ray-parker-jr
 https://longboredsurfer.com/charts/artists/ray-peterson
 https://longboredsurfer.com/charts/artists/ray-stevens
 https://longboredsurfer.com/charts/artists/raydio
+https://longboredsurfer.com/charts/artists/raye
 https://longboredsurfer.com/charts/artists/ready-for-the-world
 https://longboredsurfer.com/charts/artists/real-mccoy
 https://longboredsurfer.com/charts/artists/red-hot-chili-peppers
@@ -2391,6 +2405,7 @@ https://longboredsurfer.com/charts/artists/rick-springfield
 https://longboredsurfer.com/charts/artists/ricky-martin
 https://longboredsurfer.com/charts/artists/righteous-brothers
 https://longboredsurfer.com/charts/artists/rihanna
+https://longboredsurfer.com/charts/artists/riley-green
 https://longboredsurfer.com/charts/artists/ringo-starr
 https://longboredsurfer.com/charts/artists/rita-coolidge
 https://longboredsurfer.com/charts/artists/rob-thomas
@@ -2620,6 +2635,7 @@ https://longboredsurfer.com/charts/artists/tremeloes
 https://longboredsurfer.com/charts/artists/trey-songz
 https://longboredsurfer.com/charts/artists/trick-daddy
 https://longboredsurfer.com/charts/artists/troggs
+https://longboredsurfer.com/charts/artists/tucker-wetmore
 https://longboredsurfer.com/charts/artists/turtles
 https://longboredsurfer.com/charts/artists/twenty-one-pilots
 https://longboredsurfer.com/charts/artists/twista
@@ -2685,6 +2701,7 @@ https://longboredsurfer.com/charts/artists/youngboy-never-broke-again
 https://longboredsurfer.com/charts/artists/yung-joc
 https://longboredsurfer.com/charts/artists/zac-brown-band
 https://longboredsurfer.com/charts/artists/zach-bryan
+https://longboredsurfer.com/charts/artists/zara-larsson
 https://longboredsurfer.com/charts/artists/zayn
 https://longboredsurfer.com/charts/artists/zedd
 https://longboredsurfer.com/charts/artists/zhane

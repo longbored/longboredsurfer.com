@@ -7,9 +7,16 @@
 <atom:link href="https://longboredsurfer.com/book-reviews/atom.xml" rel="self" type="application/rss+xml" />
 <description>The RSS feed for LongboredSurfer.com's book reviews.</description>
 <language>en-us</language>
-<pubDate>Sat, 05 Dec 2026 00:00:00 -0700</pubDate>
+<pubDate>Sat, 12 Dec 2026 00:00:00 -0700</pubDate>
 <docs>https://longboredsurfer.com/book-reviews/atom.xml</docs>
 <generator>https://longboredsurfer.com</generator>
+<item>
+<title>Mad Mabel</title>
+<link>https://longboredsurfer.com/book-reviews/mad-mabel</link>
+<description>This was a quick and engaging book. Spurred by the unexpected death of her neighbor, we slowly learn...</description>
+<pubDate>Sat, 12 Dec 2026 00:00:00 -0700</pubDate>
+<guid>https://longboredsurfer.com/book-reviews/mad-mabel</guid>
+</item>
 <item>
 <title>Harry Potter and the Half-Blood Prince (Full-Cast Edition)</title>
 <link>https://longboredsurfer.com/book-reviews/harry-potter-and-the-half-blood-prince-full-cast-edition</link>
@@ -72,13 +79,6 @@
 <description>Stephen Leeds has a special ability to essentially allow multiple personalities to take on...</description>
 <pubDate>Thu, 24 Sep 2026 00:00:00 -0600</pubDate>
 <guid>https://longboredsurfer.com/book-reviews/stephen-leeds-death-&amp;-faxes</guid>
-</item>
-<item>
-<title>Tiamat&#39;s Wrath</title>
-<link>https://longboredsurfer.com/book-reviews/tiamats-wrath</link>
-<description>A perfect setup for the next book - the series finale. I've appreciate the way the stories keep me...</description>
-<pubDate>Tue, 22 Sep 2026 00:00:00 -0600</pubDate>
-<guid>https://longboredsurfer.com/book-reviews/tiamats-wrath</guid>
 </item>
 </channel>
 </rss>
